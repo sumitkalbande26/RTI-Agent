@@ -1,0 +1,30 @@
+# Virtual environment
+venv_new/
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables — SECRET
+.env
+
+# TinyDB — user data
+data/rti_cases.json
+
+# PDF files — badi hain
+data/raw/RTI_ACT_2005.pdf
+sample.pdf
+
+# Test files
+test_*.py
+
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini

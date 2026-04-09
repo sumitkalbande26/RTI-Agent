@@ -1,0 +1,424 @@
+[
+  {
+    "id": "NMC_001",
+    "department_name": "Nagpur Municipal Corporation",
+    "short_name": "NMC",
+    "category": "municipal_services",
+    "sub_categories": [
+      "road_repair",
+      "water_supply",
+      "drainage",
+      "street_lights",
+      "garbage_collection",
+      "building_permission",
+      "property_tax",
+      "birth_death_certificate",
+      "garden_maintenance",
+      "encroachment"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Deputy Commissioner / Assistant Commissioner (RTI Cell)",
+      "address": "Mahapal Building, Mahal, Nagpur - 440032",
+      "phone": "0712-2567890",
+      "email": "rti@nagpurcorporation.com",
+      "office_hours": "10:30 AM to 5:30 PM (Monday to Saturday, except 2nd and 4th Saturday)",
+      "note": "PIO officer changes frequently — verify at nagpurcorporation.com/rti before filing"
+    },
+    "first_appellate_authority": {
+      "designation": "Additional Commissioner / Municipal Commissioner",
+      "address": "Mahapal Building, Mahal, Nagpur - 440032"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Demand Draft (NMC)", "Postal Order", "Court Fee Stamp"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page (A4 size)"
+    },
+    "online_filing": false,
+    "portal_url": "nagpurcorporation.com",
+    "rti_section_url": "nagpurcorporation.com/rti",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "Road repair expenditure and contractor details",
+      "Property tax assessment records",
+      "Building permission status",
+      "Ward-wise budget allocation",
+      "Garbage collection contract details",
+      "Water supply pipeline work expenditure",
+      "Birth and death certificate records"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "nagpurcorporation.com official website"
+  },
+  {
+    "id": "NCP_001",
+    "department_name": "Nagpur City Police Commissionerate",
+    "short_name": "Nagpur Police",
+    "category": "police",
+    "sub_categories": [
+      "fir_copy",
+      "action_taken_report",
+      "complaint_status",
+      "police_verification",
+      "crime_statistics",
+      "arrest_details",
+      "chargesheet"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Deputy Commissioner of Police (Headquarters) / designated SPIO",
+      "address": "Police Commissioner Office, Civil Lines, Nagpur - 440001",
+      "phone": "0712-2565151",
+      "email": "cp.nagpur@mahapolice.gov.in",
+      "office_hours": "10:00 AM to 5:00 PM (Monday to Saturday)",
+      "note": "For FIR copy — also try the concerned Police Station SPIO directly, faster response"
+    },
+    "first_appellate_authority": {
+      "designation": "Additional Commissioner of Police / Joint Commissioner of Police",
+      "address": "Police Commissioner Office, Civil Lines, Nagpur - 440001"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Postal Order", "Court Fee Stamp"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page"
+    },
+    "online_filing": false,
+    "portal_url": "nagpurpolice.gov.in",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "FIR copy (First Information Report)",
+      "Action Taken Report on complaint",
+      "Status of police complaint",
+      "Police verification certificate status",
+      "Arrest and remand details",
+      "Crime statistics of an area",
+      "Details of chargesheet filed in court"
+    ],
+    "important_note": "CIC has repeatedly held that FIR is a public document — police CANNOT deny FIR copy under RTI",
+    "last_verified": "2025-11-18",
+    "verification_source": "nagpurpolice.gov.in official website"
+  },
+  {
+    "id": "ZP_EDU_001",
+    "department_name": "Zila Parishad Nagpur — Education Department",
+    "short_name": "ZP Education Nagpur",
+    "category": "education",
+    "sub_categories": [
+      "teacher_appointment",
+      "teacher_salary",
+      "school_grant",
+      "scholarship_status",
+      "student_records",
+      "school_infrastructure",
+      "mid_day_meal",
+      "examination_results"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Chief Executive Officer (CEO) / Education Officer — designated SPIO",
+      "address": "Zila Parishad Office, Civil Lines, Nagpur - 440001",
+      "phone": "0712-2523000",
+      "email": "ceonagpur@zpnagpur.gov.in",
+      "office_hours": "10:30 AM to 5:30 PM (Monday to Saturday)",
+      "note": "For school-level RTI — also approach Block Education Officer (BEO) of respective block"
+    },
+    "first_appellate_authority": {
+      "designation": "Chief Executive Officer, Zila Parishad Nagpur",
+      "address": "Zila Parishad Office, Civil Lines, Nagpur - 440001"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Postal Order", "Court Fee Stamp"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page"
+    },
+    "online_filing": false,
+    "portal_url": "zpnagpur.gov.in",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "Number of sanctioned vs filled teacher posts in a school",
+      "Teacher salary and allowance details",
+      "School building repair and construction expenditure",
+      "Mid-day meal scheme expenditure and beneficiaries",
+      "Scholarship disbursement details",
+      "School grant utilization",
+      "Student enrollment and dropout statistics"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "zpnagpur.gov.in official website"
+  },
+  {
+    "id": "PWD_001",
+    "department_name": "Public Works Department — Nagpur Division",
+    "short_name": "PWD Nagpur",
+    "category": "public_works",
+    "sub_categories": [
+      "road_construction",
+      "bridge_construction",
+      "government_building",
+      "tender_details",
+      "contractor_details",
+      "expenditure_details",
+      "work_completion_certificate"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Executive Engineer / Superintending Engineer — designated SPIO",
+      "address": "PWD Office, Civil Lines, Nagpur - 440001",
+      "phone": "0712-2523456",
+      "email": "se.pwd.nagpur@maharashtra.gov.in",
+      "office_hours": "10:30 AM to 5:30 PM (Monday to Saturday)",
+      "note": "State highways aur national highways ke liye — NHAI alag department hai"
+    },
+    "first_appellate_authority": {
+      "designation": "Superintending Engineer / Chief Engineer, PWD Maharashtra",
+      "address": "PWD Office, Civil Lines, Nagpur - 440001"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Demand Draft", "Postal Order"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page"
+    },
+    "online_filing": false,
+    "portal_url": "pwd.maharashtra.gov.in",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "Tender documents and contractor selection process",
+      "Road construction cost and completion status",
+      "Bridge inspection reports",
+      "Government building construction expenditure",
+      "Quality inspection reports of completed works",
+      "Contractor payment details"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "pwd.maharashtra.gov.in"
+  },
+  {
+    "id": "CIVIL_HOSPITAL_001",
+    "department_name": "Government Medical College and Hospital Nagpur",
+    "short_name": "GMCH Nagpur",
+    "category": "health",
+    "sub_categories": [
+      "patient_treatment_records",
+      "medicine_procurement",
+      "doctor_attendance",
+      "equipment_purchase",
+      "staff_details",
+      "medical_certificate"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Medical Superintendent / Dean — designated SPIO",
+      "address": "Government Medical College and Hospital, Hanuman Nagar, Nagpur - 440009",
+      "phone": "0712-2748685",
+      "email": "dean.gmcnagpur@maharashtra.gov.in",
+      "office_hours": "10:00 AM to 5:00 PM (Monday to Saturday)"
+    },
+    "first_appellate_authority": {
+      "designation": "Director of Medical Education and Research (DMER)",
+      "address": "DMER Office, Mumbai"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Postal Order"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page"
+    },
+    "online_filing": false,
+    "portal_url": "gmcnagpur.edu.in",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "Medicine procurement details and rates",
+      "Doctor and staff attendance records",
+      "Medical equipment purchase and maintenance",
+      "Patient treatment protocol details",
+      "Mortality audit reports",
+      "Budget allocation and expenditure"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "gmcnagpur.edu.in"
+  },
+  {
+    "id": "COLLECTOR_001",
+    "department_name": "District Collector Office Nagpur",
+    "short_name": "Collector Nagpur",
+    "category": "revenue",
+    "sub_categories": [
+      "land_records",
+      "7_12_extract",
+      "mutation_records",
+      "property_records",
+      "ration_card",
+      "caste_certificate",
+      "domicile_certificate",
+      "disaster_relief",
+      "election_matters"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Resident Deputy Collector / Additional Collector — designated SPIO",
+      "address": "District Collector Office, Civil Lines, Nagpur - 440001",
+      "phone": "0712-2565222",
+      "email": "collector.nagpur@maharashtra.gov.in",
+      "office_hours": "10:30 AM to 5:30 PM (Monday to Saturday)",
+      "note": "Land records ke liye concerned Tehsildar bhi SPIO hote hain — faster response milti hai"
+    },
+    "first_appellate_authority": {
+      "designation": "District Collector, Nagpur",
+      "address": "District Collector Office, Civil Lines, Nagpur - 440001"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Postal Order", "Court Fee Stamp"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page"
+    },
+    "online_filing": false,
+    "portal_url": "nagpur.gov.in",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "Land ownership records (7/12 extract)",
+      "Mutation (Ferfar) records",
+      "Land acquisition details and compensation",
+      "Ration card application status",
+      "Caste certificate application status",
+      "Disaster relief distribution details",
+      "Government land allotment records"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "nagpur.gov.in official website"
+  },
+  {
+    "id": "MSEB_001",
+    "department_name": "Maharashtra State Electricity Distribution Company Limited — Nagpur",
+    "short_name": "MSEDCL Nagpur",
+    "category": "electricity",
+    "sub_categories": [
+      "new_connection",
+      "meter_reading",
+      "billing_dispute",
+      "power_outage",
+      "transformer_installation",
+      "line_repair"
+    ],
+    "city": "Nagpur",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Superintending Engineer / Executive Engineer — designated SPIO",
+      "address": "MSEDCL Nagpur Zone Office, Nagpur - 440001",
+      "phone": "0712-2723456",
+      "email": "se.nagpur@mahadiscom.in",
+      "office_hours": "10:00 AM to 5:30 PM (Monday to Saturday)"
+    },
+    "first_appellate_authority": {
+      "designation": "Chief Engineer, MSEDCL Nagpur Zone",
+      "address": "MSEDCL Nagpur Zone Office, Nagpur - 440001"
+    },
+    "second_appeal": {
+      "body": "Maharashtra State Information Commission (MSIC)",
+      "address": "Old Secretariat Building, Madam Cama Road, Mumbai - 400032",
+      "website": "sic.maharashtra.gov.in"
+    },
+    "fee_details": {
+      "application_fee": "Rs. 10",
+      "payment_modes": ["Cash at counter", "Demand Draft (MSEDCL)", "Postal Order"],
+      "bpl_exemption": true,
+      "per_page_cost": "Rs. 2 per page"
+    },
+    "online_filing": false,
+    "portal_url": "mahadiscom.in",
+    "physical_submission": true,
+    "typical_rti_uses": [
+      "New electricity connection application status",
+      "Meter reading and billing calculation details",
+      "Power outage frequency and restoration time records",
+      "Transformer replacement/upgrade details",
+      "Line repair expenditure and contractor details",
+      "Subsidy scheme beneficiary details"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "mahadiscom.in official website"
+  },
+  {
+    "id": "MSIC_001",
+    "department_name": "Maharashtra State Information Commission",
+    "short_name": "MSIC",
+    "category": "second_appeal_body",
+    "sub_categories": [
+      "second_appeal",
+      "complaint_under_s18"
+    ],
+    "city": "Mumbai",
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "pio": {
+      "designation": "Registrar, Maharashtra State Information Commission",
+      "address": "Old Secretariat Building, Madam Cama Road, Mantralaya, Mumbai - 400032",
+      "phone": "022-22025673",
+      "email": "msic@maharashtra.gov.in",
+      "office_hours": "10:30 AM to 5:30 PM (Monday to Friday)"
+    },
+    "important_note": "Yeh Second Appeal body hai — pehle First Appeal department mein karo, tab yahan aao",
+    "online_filing": true,
+    "portal_url": "sic.maharashtra.gov.in",
+    "physical_submission": true,
+    "fee_details": {
+      "application_fee": "Free — Second Appeal mein koi fee nahi",
+      "bpl_exemption": true
+    },
+    "typical_uses": [
+      "First Appeal ke baad bhi information nahi mili",
+      "First Appellate Authority ne bhi deny kiya",
+      "PIO hi designate nahi hua department mein",
+      "Penalty impose karwani ho PIO pe"
+    ],
+    "last_verified": "2025-11-18",
+    "verification_source": "sic.maharashtra.gov.in"
+  }
+]

@@ -1,0 +1,300 @@
+[
+  {
+    "number": "S.1",
+    "title": "Short title, extent and commencement",
+    "full_text": "This Act may be called the Right to Information Act, 2005. It extends to the whole of India. The provisions of sub-section (1) of section 4, sub-sections (1) and (2) of section 5, sections 12, 13, 15, 16, 24, 27 and 28 shall come into force at once, and the remaining provisions of this Act shall come into force on the one hundred and twentieth day of its enactment.",
+    "simple_text": "Yeh Act ka naam hai 'Right to Information Act, 2005'. Poore India mein laagu hota hai. 12 October 2005 se poora Act lagu hua.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "Act No. 22 of 2005",
+      "Poore India mein laagu — koi state exempt nahi",
+      "As on 18th November 2025 — latest amended version"
+    ]
+  },
+  {
+    "number": "S.2",
+    "title": "Definitions",
+    "full_text": "In this Act, unless the context otherwise requires: (a) 'appropriate Government' means in relation to a public authority which is established, constituted, owned, controlled or substantially financed by funds provided directly or indirectly by the Central Government or the Union territory administration, the Central Government; by the State Government, the State Government. (b) 'Central Information Commission' means the Central Information Commission constituted under sub-section (1) of section 12. (c) 'Central Public Information Officer' means the Central Public Information Officer designated under sub-section (1) and includes a Central Assistant Public Information Officer designated as such under sub-section (2) of section 5. (f) 'information' means any material in any form, including records, documents, memos, e-mails, opinions, advices, press releases, circulars, orders, logbooks, contracts, reports, papers, samples, models, data material held in any electronic form and information relating to any private body which can be accessed by a public authority under any other law for the time being in force. (h) 'public authority' means any authority or body or institution of self-government established or constituted by or under the Constitution; by any other law made by Parliament; by any other law made by State Legislature; by notification issued or order made by the appropriate Government, and includes any body owned, controlled or substantially financed; non-Government organisation substantially financed, directly or indirectly by funds provided by the appropriate Government. (i) 'record' includes any document, manuscript and file; any microfilm, microfiche and facsimile copy of a document; any reproduction of image or images embodied in such microfilm; any other material produced by a computer or any other device. (j) 'right to information' means the right to information accessible under this Act which is held by or under the control of any public authority and includes the right to inspection of work, documents, records; taking notes, extracts or certified copies of documents or records; taking certified samples of material; obtaining information in the form of diskettes, floppies, tapes, video cassettes or in any other electronic mode or through printouts where such information is stored in a computer or in any other device. (n) 'third party' means a person other than the citizen making a request for information and includes a public authority.",
+    "simple_text": "Yeh section define karta hai ki 'information' kya hai, 'public authority' kya hai. IMPORTANT: Information matlab sirf documents nahi — emails, orders, contracts, logbooks, e-data sab kuch. Public authority matlab NMC, Police, Schools — koi bhi government se bani ya fund hui body.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "Information = documents, memos, emails, orders, logbooks, contracts, reports, electronic data — har form mein",
+      "Public authority = Constitution se ya Parliament/State Legislature se bani koi bhi body",
+      "NGO bhi agar government funds leti hai toh public authority hai",
+      "Right to information mein inspection, certified copies, samples lena bhi included hai",
+      "Third party = woh person jiske baare mein information maangi gayi hai"
+    ]
+  },
+  {
+    "number": "S.3",
+    "title": "Right to information",
+    "full_text": "Subject to the provisions of this Act, all citizens shall have the right to information.",
+    "simple_text": "Har Indian citizen ko RTI file karne ka adhikar hai. Yeh fundamental right hai. Koi bhi rok nahi sakta — age, gender, income koi bhi condition nahi.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "Har citizen ko right hai — bilkul simple",
+      "Koi restriction nahi — umar, gender, income, education kuch bhi matter nahi karta",
+      "Sirf Indian citizens — foreigners RTI file nahi kar sakte",
+      "Subject to provisions — matlab S.8 exemptions laagu honge"
+    ]
+  },
+  {
+    "number": "S.4",
+    "title": "Obligations of public authorities",
+    "full_text": "Every public authority shall: (a) maintain all its records duly catalogued and indexed in a manner and the form which facilitates the right to information under this Act and ensure that all records that are appropriate to be computerised are, within a reasonable time and subject to availability of resources, computerised and connected through a network all over the country on different systems so that access to such records is facilitated; (b) publish within one hundred and twenty days from the enactment of this Act: the particulars of its organisation, functions and duties; the powers and duties of its officers and employees; the procedure followed in the decision making process; the norms set by it for the discharge of its functions; the rules, regulations, instructions, manuals and records held by it; a statement of the categories of documents held by it; the particulars of any arrangement for consultation with members of the public; a statement of the boards, councils, committees; a directory of its officers and employees; the monthly remuneration received by each of its officers and employees; the budget allocated to each of its agency; the manner of execution of subsidy programmes; particulars of recipients of concessions, permits or authorisations; details of information available in electronic form; the particulars of facilities available to citizens for obtaining information; the names, designations and other particulars of the Public Information Officers; (c) publish all relevant facts while formulating important policies or announcing the decisions which affect public; (d) provide reasons for its administrative or quasi-judicial decisions to affected persons.",
+    "simple_text": "Har government department ko apne records maintain karne CHAHIYE aur proactively information publish karni chahiye. Iska matlab hai — agar koi department ne records hi nahi rakhe, woh department ka galat hai, tumhara nahi. RTI mein yeh point use kar sakte ho.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "Departments ko records properly maintain karne zaroori hain — catalogued aur indexed",
+      "120 din ke andar departments ko suo-motu 17 types ki information publish karni thi",
+      "Budget, employee salaries, subsidy details — sab public honi chahiye",
+      "PIO ke naam aur contact details public domain mein hone chahiye",
+      "Records nahi hain — department ka dosh hai, RTI mein mention karo",
+      "Agar info proactively available hai toh RTI ki zaroorat nahi padti"
+    ]
+  },
+  {
+    "number": "S.5",
+    "title": "Designation of Public Information Officers",
+    "full_text": "Every public authority shall, within one hundred days of the enactment of this Act, designate as many officers as the Central Public Information Officers or State Public Information Officers as may be necessary to provide information to persons requesting for the information under this Act. Without prejudice to the provisions of sub-section (1), every public authority shall designate an officer, within one hundred days of the enactment of this Act, at each sub-divisional level or other sub-district level as a Central Assistant Public Information Officer or a State Assistant Public Information Officer to receive the applications for information or appeals under this Act for forwarding the same forthwith to the Central Public Information Officer or the State Public Information Officer. Provided that where an application for information or appeal is given to a Central Assistant Public Information Officer or a State Assistant Public Information Officer, a period of five days shall be added in computing the period for response specified under sub-section (1) of section 7.",
+    "simple_text": "Har department mein ek PIO (Public Information Officer) hona ZAROORI hai. Tumhari RTI PIO ko hi address karni hoti hai. APIO (Assistant PIO) ko doge toh 5 extra din lag jaate hain — directly PIO ko do.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "Har department mein PIO designate hona zaroori hai",
+      "APIO ko application doge toh 5 din extra lagte hain — 30 nahi 35 din",
+      "Directly PIO ko do — fast response ke liye",
+      "Agar department ne PIO designate nahi kiya — yeh S.18 ke under CIC mein complaint ho sakti hai",
+      "PIO ka naam S.4 ke under public hona chahiye"
+    ]
+  },
+  {
+    "number": "S.6",
+    "title": "Request for obtaining information",
+    "full_text": "A person, who desires to obtain any information under this Act, shall make a request in writing or through electronic means in English or Hindi or in the official language of the area in which the application is being made, accompanying such fee as may be prescribed, to: (a) the Central Public Information Officer or State Public Information Officer, as the case may be, of the concerned public authority; (b) the Central Assistant Public Information Officer or State Assistant Public Information Officer, as the case may be, specifying the particulars of the information sought by him or her. Provided that where such request cannot be made in writing, the Central Public Information Officer or State Public Information Officer shall render all reasonable assistance to the person making the request orally to reduce the same in writing. An applicant making request for information shall not be required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him. Where an application is made to a public authority requesting for an information which is held by another public authority; or the subject matter of which is more closely connected with the functions of another public authority, the public authority, to which such application is made, shall transfer the application or such part of it as may be appropriate to that other public authority and inform the applicant immediately about such transfer. Provided that the transfer of an application pursuant to this sub-section shall be made as soon as practicable but in no case later than five days from the date of receipt of the application.",
+    "simple_text": "RTI application kaise file karein. Written ya online, Hindi/English/local language. Fee Rs.10. SABSE IMPORTANT — reason batana ZAROORI NAHI. Galat department ko bhejo — woh khud sahi department ko transfer karenge 5 din mein.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "Written application — haath se likhi ya typed dono chalti hai",
+      "Language — English, Hindi, ya local/regional language — koi restriction nahi",
+      "Fee — Rs.10 (BPL card holders ke liye bilkul free)",
+      "REASON BATANA ZAROORI NAHI — yeh applicant ka legal right hai",
+      "Online bhi hoti hai — rtionline.gov.in pe central departments ke liye",
+      "Galat department ko bheja toh woh 5 din mein sahi department ko transfer karenge",
+      "Likhne mein takleef hai toh PIO khud likh dega — oral request bhi acceptable"
+    ]
+  },
+  {
+    "number": "S.7",
+    "title": "Disposal of request",
+    "full_text": "The Central Public Information Officer or State Public Information Officer, on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request, either provide the information on payment of such fee as may be prescribed or reject the request for any of the reasons specified in sections 8 and 9. Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request. If the Central Public Information Officer or State Public Information Officer fails to give decision on the request for information within the period specified under sub-section (1), the Central Public Information Officer or State Public Information Officer shall be deemed to have refused the request. Where a decision is taken to provide the information on payment of any further fee representing the cost of providing the information, the Central Public Information Officer or State Public Information Officer shall send an intimation to the person making the request, giving the details of further fees representing the cost of providing the information. Notwithstanding anything contained in sub-section (5), the person making request for the information shall be provided the information free of charge where a public authority fails to comply with the time limits specified in sub-section (1). Where a request has been rejected under sub-section (1), the Central Public Information Officer or State Public Information Officer shall communicate to the person making the request: the reasons for such rejection; the period within which an appeal against such rejection may be preferred; and the particulars of the appellate authority.",
+    "simple_text": "PIO ko 30 din mein reply DENI ZAROORI HAI — yeh law hai. Life/liberty matter mein 48 ghante. 30 din mein reply nahi aai = automatically deemed refusal = First Appeal file karo. Agar late reply aai toh information FREE milegi.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "30 din — normal RTI ke liye hard legal deadline",
+      "48 ghante — life ya liberty ke liye (police custody, medical emergency)",
+      "30 din ke baad koi reply nahi = deemed refusal — seedha First Appeal S.19 file karo",
+      "Late reply aane pe information FREE milegi — PIO fee nahi maang sakta",
+      "Rejection mein PIO ko reason batana zaroori hai + appeal authority details deni hogi",
+      "Agar APIO ko diya tha toh 5 extra din — matlab 35 din total",
+      "Reject kiya toh S.8 ya S.9 ka reason batana zaroori hai"
+    ]
+  },
+  {
+    "number": "S.8",
+    "title": "Exemption from disclosure of information",
+    "full_text": "Notwithstanding anything contained in this Act, there shall be no obligation to give any citizen: (a) information, disclosure of which would prejudicially affect the sovereignty and integrity of India, the security, strategic, scientific or economic interests of the State, relation with foreign State or lead to incitement of an offence; (b) information which has been expressly forbidden to be published by any court of law or tribunal or the disclosure of which may constitute contempt of court; (c) information, the disclosure of which would cause a breach of privilege of Parliament or the State Legislature; (d) information including commercial confidence, trade secrets or intellectual property, the disclosure of which would harm the competitive position of a third party, unless the competent authority is satisfied that larger public interest warrants the disclosure of such information; (e) information available to a person in his fiduciary relationship, unless the competent authority is satisfied that the larger public interest warrants the disclosure of such information; (f) information received in confidence from foreign Government; (g) information, the disclosure of which would endanger the life or physical safety of any person or identify the source of information or assistance given in confidence for law enforcement or security purposes; (h) information which would impede the process of investigation or apprehension or prosecution of offenders; (i) cabinet papers including records of deliberations of the Council of Ministers, Secretaries and other officers. Provided that the decisions of Council of Ministers, the reasons thereof, and the material on the basis of which the decisions were taken shall be made public after the decision has been taken, and the matter is complete, or over. (j) information which relates to personal information. Notwithstanding anything in the Official Secrets Act, 1923 nor any of the exemptions permissible in accordance with sub-section (1), a public authority may allow access to information, if public interest in disclosure outweighs the harm to the protected interests. Subject to the provisions of clauses (a), (c) and (i) of sub-section (1), any information relating to any occurrence, event or matter which has taken place, occurred or happened twenty years before the date on which any request is made under section 6 shall be provided to any person making a request under that section.",
+    "simple_text": "Yeh information RTI mein NAHI milegi. Lekin common RTI cases — road repair, school records, police FIR, salary — S.8 mein usually NAHI aate. Public interest mein exemptions override ho sakte hain. 20 saal purani info koi bhi le sakta hai.",
+    "always_applicable": false,
+    "category": "exemption",
+    "applies_to": ["exemption_check"],
+    "sub_sections": {
+      "S.8(1)(a)": "National security, sovereignty, integrity — nahi milegi",
+      "S.8(1)(b)": "Court ne forbidden kiya ho — nahi milegi",
+      "S.8(1)(c)": "Parliament privilege — nahi milegi",
+      "S.8(1)(d)": "Trade secrets, intellectual property — public interest nahi hua toh nahi milegi",
+      "S.8(1)(e)": "Fiduciary relationship mein — public interest nahi hua toh nahi milegi",
+      "S.8(1)(f)": "Foreign government se confidential — nahi milegi",
+      "S.8(1)(g)": "Kisi ki life/safety endanger kare — nahi milegi",
+      "S.8(1)(h)": "Investigation/prosecution rok de — nahi milegi",
+      "S.8(1)(i)": "Cabinet papers — 20 saal tak nahi milegi",
+      "S.8(1)(j)": "Personal information — nahi milegi (amended by DPDP Act 2023, w.e.f. 13-11-2025)"
+    },
+    "key_points": [
+      "Road repair, municipal expenditure — S.8 LAAGU NAHI HOTA",
+      "School teacher salary, government employee details — S.8 LAAGU NAHI HOTA",
+      "Police FIR copy — S.8 LAAGU NAHI HOTA (CIC ne kai baar decide kiya hai)",
+      "PUBLIC INTEREST mein koi bhi exemption override ho sakti hai — S.8(2)",
+      "20 saal purani information SABKO milegi — koi exemption nahi",
+      "S.8(1)(j) ab sirf 'personal information' — DPDP Act 2023 se amended, November 2025 se lagu",
+      "Exemption DISCRETIONARY hai — PIO de sakta hai agar public interest zyada ho"
+    ]
+  },
+  {
+    "number": "S.9",
+    "title": "Grounds for rejection in certain cases",
+    "full_text": "Without prejudice to the provisions of section 8, a Central Public Information Officer or a State Public Information Officer, as the case may be, may reject a request for information where such a request for providing access would involve an infringement of copyright subsisting in a person other than the State.",
+    "simple_text": "Copyright wali cheez maangi ho toh PIO reject kar sakta hai. Example: kisi private publisher ki book ya content — lekin government documents mein copyright nahi hota, toh yeh rare case hai.",
+    "always_applicable": false,
+    "category": "exemption",
+    "applies_to": ["copyright_check"],
+    "key_points": [
+      "Sirf copyright infringement ke case mein reject kar sakte hain",
+      "Government documents mein copyright nahi hota — yeh section rarely apply hota hai",
+      "Private publisher ki material mangi ho toh lagu hoga"
+    ]
+  },
+  {
+    "number": "S.10",
+    "title": "Severability",
+    "full_text": "Where a request for access to information is rejected on the ground that it is in relation to information which is exempt from disclosure, then, notwithstanding anything contained in this Act, access may be provided to that part of the record which does not contain any information which is exempt from disclosure under this Act and which can reasonably be severed from any part that contains exempt information. Where access is granted to a part of the record under sub-section (1), the Central Public Information Officer or State Public Information Officer shall give a notice to the applicant, informing that only part of the record requested, after severance of the record containing information which is exempt from disclosure, is being provided; the reasons for the decision; the name and designation of the person giving the decision; the details of the fees calculated; and rights with respect to review of the decision.",
+    "simple_text": "Agar ek document mein kuch part exempt hai aur kuch nahi — toh PIO sirf exempt part hata ke baaki information DENI PADEGI. Poora document reject NAHI kar sakta sirf isliye ki usme kuch exempt content bhi hai.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["rejection_check"],
+    "key_points": [
+      "Partial rejection possible — poora reject nahi kar sakte",
+      "Exempt part hatao, baaki do — yeh PIO ki duty hai",
+      "Agar PIO poora reject kare jab sirf kuch part exempt tha — S.19 mein appeal karo",
+      "Notice dena zaroori hai — reason, fee, appeal details sab batao"
+    ]
+  },
+  {
+    "number": "S.11",
+    "title": "Third party information",
+    "full_text": "Where a Central Public Information Officer or a State Public Information Officer intends to disclose any information or record, or part thereof on a request made under this Act, which relates to or has been supplied by a third party and has been treated as confidential by that third party, the Central Public Information Officer or State Public Information Officer shall, within five days from the receipt of the request, give a written notice to such third party of the request and of the fact that the Central Public Information Officer or State Public Information Officer intends to disclose the information or record, or part thereof, and invite the third party to make a submission in writing or orally, regarding whether the information should be disclosed, and such submission of the third party shall be kept in view while taking a decision about disclosure of information. Provided that except in the case of trade or commercial secrets protected by law, disclosure may be allowed if the public interest in disclosure outweighs in importance any possible harm or injury to the interests of such third party. The third party shall, within ten days from the date of receipt of such notice, be given the opportunity to make representation against the proposed disclosure. The Central Public Information Officer or State Public Information Officer shall, within forty days after receipt of the request under section 6, make a decision as to whether or not to disclose the information.",
+    "simple_text": "Agar RTI mein kisi private party (third party) ki confidential info maangi gayi hai — PIO 5 din mein us party ko notice dega. Third party 10 din mein objection de sakti hai. PIO 40 din mein decision karega.",
+    "always_applicable": false,
+    "category": "third_party",
+    "applies_to": ["third_party_check"],
+    "key_points": [
+      "Third party info = kisi private company ya person ki confidential information",
+      "PIO 5 din mein third party ko notice dega",
+      "Third party 10 din mein objection de sakti hai",
+      "Total 40 din — normal 30 nahi",
+      "Public interest > third party harm — toh disclosure hogi",
+      "Trade secrets protected by law — extra protection milti hai"
+    ]
+  },
+  {
+    "number": "S.18",
+    "title": "Powers and functions of Information Commissions",
+    "full_text": "It shall be the duty of the Central Information Commission or State Information Commission to receive and inquire into a complaint from any person: (a) who has been unable to submit a request to a Central Public Information Officer or State Public Information Officer by reason that no such officer has been appointed; (b) who has been refused access to any information requested under this Act; (c) who has not been given a response to a request for information within the time limit specified under this Act; (d) who has been required to pay an amount of fee which he or she considers unreasonable; (e) who believes that he or she has been given incomplete, misleading or false information under this Act. The Central Information Commission or State Information Commission shall, while inquiring into any matter under this section, have the same powers as are vested in a civil court while trying a suit, in respect of summoning and enforcing the attendance of persons and compel them to give evidence; requiring the discovery and inspection of documents; receiving evidence on affidavit; requisitioning any public record or copies thereof from any court or office; issuing summons for examination of witnesses or documents.",
+    "simple_text": "CIC (Central Information Commission) ya SIC (State Information Commission) ke paas seedha complaint karo agar: PIO appointed hi nahi hai, information refuse ki, time limit miss ki, zyada fee maangi, galat info di. CIC ke paas civil court jaisi powers hain.",
+    "always_applicable": true,
+    "category": "complaint",
+    "applies_to": ["complaint_process"],
+    "key_points": [
+      "S.18 complaint — jab First Appeal bhi nahi karna, seedha CIC jaao",
+      "PIO hi nahi hai toh seedha CIC mein complaint karo",
+      "CIC ke paas civil court jaisi powers — summon, evidence, records sab",
+      "Unreasonable fee ke against bhi CIC mein complaint hoti hai",
+      "Galat ya incomplete information ke against bhi complaint hoti hai"
+    ]
+  },
+  {
+    "number": "S.19",
+    "title": "Appeal",
+    "full_text": "Any person who does not receive a decision within the time specified in sub-section (1) or clause (a) of sub-section (3) of section 7, or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank to the Central Public Information Officer or State Public Information Officer in each public authority. Provided that such officer may admit the appeal after the expiry of the period of thirty days if he or she is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time. A second appeal against the decision under sub-section (1) shall lie within ninety days from the date on which the decision should have been made or was actually received, with the Central Information Commission or the State Information Commission. Provided that the Central Information Commission or the State Information Commission may admit the appeal after the expiry of the period of ninety days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time. In any appeal proceedings, the onus to prove that a denial of a request was justified shall be on the Central Public Information Officer or State Public Information Officer who denied the request. An appeal under sub-section (1) or sub-section (2) shall be disposed of within thirty days of the receipt of the appeal or within such extended period not exceeding a total of forty-five days. The decision of the Central Information Commission or State Information Commission shall be binding.",
+    "simple_text": "30 din mein reply nahi mili ya reply se khush nahi? Pehle First Appeal — usi department ke senior officer ke paas, 30 din mein. Usse bhi nahi mila? Second Appeal — CIC ke paas, 90 din mein. IMPORTANT: PIO ko prove karna hoga ki denial sahi tha — tumhe nahi.",
+    "always_applicable": true,
+    "category": "appeal",
+    "applies_to": ["appeal_process"],
+    "key_points": [
+      "First Appeal — 30 din ke andar, usi department ke senior officer ke paas",
+      "Second Appeal — 90 din ke andar, CIC (central) ya SIC (state) ke paas",
+      "Appeal bilkul FREE hai — koi fee nahi",
+      "Burden of proof PIO pe hai — tumhe nahi prove karna ki info exist karti hai",
+      "First Appeal 30-45 din mein dispose honi chahiye",
+      "CIC ka order FINAL aur BINDING hai — government maan'ne ke liye bound hai",
+      "30 din baad bhi appeal accept ho sakti hai agar valid reason ho"
+    ]
+  },
+  {
+    "number": "S.20",
+    "title": "Penalties",
+    "full_text": "Where the Central Information Commission or the State Information Commission, at the time of deciding any complaint or appeal is of the opinion that the Central Public Information Officer or the State Public Information Officer has, without any reasonable cause, refused to receive an application for information or has not furnished information within the time specified under sub-section (1) of section 7 or malafidely denied the request for information or knowingly given incorrect, incomplete or misleading information or destroyed information which was the subject of the request or obstructed in any manner in furnishing the information, it shall impose a penalty of two hundred and fifty rupees each day till application is received or information is furnished, so however, the total amount of such penalty shall not exceed twenty-five thousand rupees. Provided that the Central Public Information Officer or the State Public Information Officer shall be given a reasonable opportunity of being heard before any penalty is imposed on him. Provided further that the burden of proving that he acted reasonably and diligently shall be on the Central Public Information Officer or the State Public Information Officer. Where the Central Information Commission or the State Information Commission is of the opinion that the Central Public Information Officer or the State Public Information Officer has, without any reasonable cause and persistently, failed to receive an application or furnish information — it shall recommend for disciplinary action against the Central Public Information Officer or the State Public Information Officer under the service rules applicable to him.",
+    "simple_text": "PIO ne deliberately information nahi di, galat info di, ya records destroy kiye? Rs.250 PER DAY penalty — maximum Rs.25,000. Yeh penalty PIO ki PERSONAL salary se kategi. Persistent default pe disciplinary action bhi ho sakta hai — job jaane ka darr!",
+    "always_applicable": false,
+    "category": "penalty",
+    "applies_to": ["penalty_process"],
+    "key_points": [
+      "Rs.250 per day penalty — jis din se info deni thi us din se",
+      "Maximum Rs.25,000 penalty total",
+      "PIO ki PERSONAL salary se kategi — department se nahi — isliye effective hai",
+      "Malafide denial, incorrect info, records destroy — sab pe penalty",
+      "Burden of proof PIO pe — use prove karna hoga ki reasonable cause tha",
+      "Persistent default pe disciplinary action — suspension tak ho sakta hai",
+      "CIC impose karta hai penalty — Second Appeal ke baad"
+    ]
+  },
+  {
+    "number": "S.22",
+    "title": "Act to have overriding effect",
+    "full_text": "The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in the Official Secrets Act, 1923, and any other law for the time being in force or in any instrument having effect by virtue of any law other than this Act.",
+    "simple_text": "RTI Act baaki sab laws se UPAR hai. Agar koi department bole 'yeh Official Secrets Act ke under secret hai' — RTI Act override karta hai. Public interest mein information deny karna mushkil hai.",
+    "always_applicable": true,
+    "category": null,
+    "applies_to": ["all"],
+    "key_points": [
+      "RTI Act > Official Secrets Act 1923",
+      "RTI Act > koi bhi aur law ya rule",
+      "Department 'confidential' bol ke deny nahi kar sakta agar RTI laagu hoti hai",
+      "Overriding effect matlab — doosre laws ki provisions RTI ko block nahi kar sakti"
+    ]
+  },
+  {
+    "number": "S.24",
+    "title": "Act not to apply to certain organisations",
+    "full_text": "Nothing contained in this Act shall apply to the intelligence and security organisations specified in the Second Schedule, being organisations established by the Central Government or any information furnished by such organisations to that Government. Provided that the information pertaining to the allegations of corruption and human rights violations shall not be excluded under this sub-section. Provided further that in the case of information sought for is in respect of allegations of violation of human rights, the information shall only be provided after the approval of the Central Information Commission, and notwithstanding anything contained in section 7, such information shall be provided within forty-five days from the date of the receipt of request.",
+    "simple_text": "Intelligence agencies (IB, RAW, CBI, NIA etc) RTI se BAHAR hain. LEKIN — corruption aur human rights violation ki info in agencies se bhi le sakte ho — CIC ki approval se.",
+    "always_applicable": false,
+    "category": "exemption",
+    "applies_to": ["intelligence_agencies"],
+    "exempt_organisations": [
+      "Intelligence Bureau (IB)",
+      "Research and Analysis Wing (RAW)",
+      "Directorate of Revenue Intelligence",
+      "Central Economic Intelligence Bureau",
+      "Directorate of Enforcement",
+      "Narcotics Control Bureau",
+      "Special Frontier Force",
+      "Border Security Force (BSF)",
+      "Central Reserve Police Force (CRPF)",
+      "Indo-Tibetan Border Police (ITBP)",
+      "Central Industrial Security Force (CISF)",
+      "National Security Guards (NSG)",
+      "Assam Rifles",
+      "Sashtra Seema Bal",
+      "Directorate General of Income-tax (Investigation)",
+      "National Technical Research Organisation",
+      "Financial Intelligence Unit India",
+      "Special Protection Group",
+      "Defence Research and Development Organisation (DRDO)",
+      "National Security Council Secretariat",
+      "Central Bureau of Investigation (CBI)",
+      "National Investigation Agency (NIA)",
+      "National Intelligence Grid",
+      "Strategic Forces Command"
+    ],
+    "key_points": [
+      "Yeh 24 intelligence agencies RTI se EXEMPT hain",
+      "EXCEPTION — corruption aur human rights violation ki info milegi",
+      "Human rights violation info — CIC approval chahiye, 45 din mein milegi",
+      "NMC, Police (normal), schools, hospitals — S.24 LAAGU NAHI HOTA"
+    ]
+  }
+]
