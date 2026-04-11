@@ -65,7 +65,18 @@ def draft_node(state: AgentState) -> AgentState:
     f"4. Each point must be clear, precise, and legally valid.\n"
     f"5. DO NOT ask 'why', 'reason', or 'action to be taken'.\n"
     f"6. If details are missing, intelligently infer a reasonable time period like 'last 6 months' or 'last 1 year'.\n"
-    f"7. Keep language formal and suitable for government submission.\n\n"
+    f"7. Keep language formal and suitable for government submission.\n"
+    f'8. For LABOUR cases specifically:\n'
+    f'   - Labour Department does NOT have private company salary records\n'
+    f'   - Ask for: complaints registered, inspection reports, action taken\n'
+    f'   - Example: "Copy of complaint registered against [company] for '
+    f'non-payment of wages"\n'
+    f'   - Example: "Inspection report conducted by Labour Inspector at '
+    f'[company] in last 2 years"\n'
+    f'9. Applicant name must be in Title Case (First Letter Capital)\n'
+    f'   - Wrong: "ayush nimje" → Correct: "Ayush Nimje"\n'
+    f'10. "To" field must always use "The Public Information Officer" — '
+    f'never use PIO designation in To field\n'
 
     f"OUTPUT FORMAT (STRICT — FOLLOW EXACTLY):\n\n"
 
